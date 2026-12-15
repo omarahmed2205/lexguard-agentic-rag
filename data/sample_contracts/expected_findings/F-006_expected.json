@@ -1,0 +1,43 @@
+
+{
+  "document_id": "F-006",
+  "expected_issue_ids": [
+    "INCOMPLETE_PARTIES",
+    "MISSING_START_DATE",
+    "MISSING_WORKPLACE",
+    "MISSING_JOB_DETAILS",
+    "MISSING_WAGE"
+  ],
+  "expected_findings": [
+    {
+      "issue_id": "INCOMPLETE_PARTIES",
+      "description": "The employer and employee identifying details are incomplete.",
+      "legal_references": ["Article 89"],
+      "severity": "High"
+    },
+    {
+      "issue_id": "MISSING_START_DATE",
+      "description": "The contract does not specify an exact employment start date.",
+      "legal_references": ["Article 89"],
+      "severity": "High"
+    },
+    {
+      "issue_id": "MISSING_WORKPLACE",
+      "description": "The workplace address is not specified.",
+      "legal_references": ["Article 89"],
+      "severity": "High"
+    },
+    {
+      "issue_id": "MISSING_JOB_DETAILS",
+      "description": "The nature and type of work are not sufficiently described.",
+      "legal_references": ["Article 89"],
+      "severity": "High"
+    },
+    {
+      "issue_id": "MISSING_WAGE",
+      "description": "The agreed wage amount, payment method, and payment schedule are missing.",
+      "legal_references": ["Article 89"],
+      "severity": "High"
+    }
+  ]
+}

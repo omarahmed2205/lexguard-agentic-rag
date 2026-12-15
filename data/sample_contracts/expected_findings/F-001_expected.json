@@ -1,0 +1,29 @@
+
+{
+  "document_id": "F-001",
+  "expected_issue_ids": [
+    "EXCESSIVE_WORKING_HOURS",
+    "NO_REST_BREAK",
+    "WEEKLY_REST_REVIEW"
+  ],
+  "expected_findings": [
+    {
+      "issue_id": "EXCESSIVE_WORKING_HOURS",
+      "description": "The stated daily schedule spans 11 hours, six days per week. Actual working hours and total workplace presence must be distinguished.",
+      "legal_references": ["Article 117", "Article 119"],
+      "severity": "High"
+    },
+    {
+      "issue_id": "NO_REST_BREAK",
+      "description": "The contract does not provide a meal or rest break.",
+      "legal_references": ["Article 118"],
+      "severity": "High"
+    },
+    {
+      "issue_id": "WEEKLY_REST_REVIEW",
+      "description": "The weekly rest arrangement should be checked against the required continuous weekly rest period.",
+      "legal_references": ["Article 120"],
+      "severity": "Medium"
+    }
+  ]
+}

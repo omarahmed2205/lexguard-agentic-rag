@@ -1,0 +1,22 @@
+
+{
+  "document_id": "F-003",
+  "expected_issue_ids": [
+    "ANNUAL_LEAVE_WAIVER",
+    "UNUSED_LEAVE_FORFEITURE"
+  ],
+  "expected_findings": [
+    {
+      "issue_id": "ANNUAL_LEAVE_WAIVER",
+      "description": "The contract attempts to make the employee permanently waive annual leave.",
+      "legal_references": ["Articles 124-125"],
+      "severity": "High"
+    },
+    {
+      "issue_id": "UNUSED_LEAVE_FORFEITURE",
+      "description": "The contract attempts to eliminate compensation for unused annual leave when employment ends.",
+      "legal_references": ["Article 125"],
+      "severity": "High"
+    }
+  ]
+}

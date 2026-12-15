@@ -1,0 +1,29 @@
+
+{
+  "document_id": "F-004",
+  "expected_issue_ids": [
+    "TERMINATION_WITHOUT_REASON",
+    "NOTICE_WAIVER",
+    "COMPENSATION_WAIVER"
+  ],
+  "expected_findings": [
+    {
+      "issue_id": "TERMINATION_WITHOUT_REASON",
+      "description": "The clause permits termination of an indefinite-term contract without a legitimate and sufficient reason.",
+      "legal_references": ["Article 157"],
+      "severity": "High"
+    },
+    {
+      "issue_id": "NOTICE_WAIVER",
+      "description": "The contract attempts to remove notice requirements without considering the statutory framework.",
+      "legal_references": ["Articles 158-161"],
+      "severity": "High"
+    },
+    {
+      "issue_id": "COMPENSATION_WAIVER",
+      "description": "The employee is asked to waive compensation and other potential statutory entitlements.",
+      "legal_references": ["Articles 164-165"],
+      "severity": "High"
+    }
+  ]
+}

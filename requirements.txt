@@ -1,0 +1,56 @@
+
+# ==============================
+# Core Framework
+# ==============================
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-experimental
+langgraph
+langgraph-checkpoint-sqlite
+
+# ==============================
+# LLM - Groq API
+# ==============================
+langchain-groq
+
+# ==============================
+# Hugging Face Embeddings
+# ==============================
+langchain-huggingface
+sentence-transformers
+transformers
+torch
+
+# ==============================
+# Vector Database - Qdrant
+# ==============================
+qdrant-client
+langchain-qdrant
+
+# ==============================
+# Document Loading
+# ==============================
+pypdf
+docx2txt
+python-docx
+
+# ==============================
+# Environment & Configuration
+# ==============================
+python-dotenv
+pydantic
+
+# ==============================
+# User Interface
+# ==============================
+streamlit
+
+# ==============================
+# Data Processing & Evaluation
+# ==============================
+pandas
+numpy
+scikit-learn
+plotly

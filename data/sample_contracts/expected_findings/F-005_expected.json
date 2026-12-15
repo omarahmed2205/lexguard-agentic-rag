@@ -1,0 +1,29 @@
+
+{
+  "document_id": "F-005",
+  "expected_issue_ids": [
+    "WAGE_NOT_SPECIFIED",
+    "PAYMENT_TERMS_UNCLEAR",
+    "UNILATERAL_WAGE_CHANGE"
+  ],
+  "expected_findings": [
+    {
+      "issue_id": "WAGE_NOT_SPECIFIED",
+      "description": "The contract does not specify an agreed wage amount.",
+      "legal_references": ["Article 89", "Article 107"],
+      "severity": "High"
+    },
+    {
+      "issue_id": "PAYMENT_TERMS_UNCLEAR",
+      "description": "The payment method and payment schedule are not clearly specified.",
+      "legal_references": ["Articles 89", "108"],
+      "severity": "High"
+    },
+    {
+      "issue_id": "UNILATERAL_WAGE_CHANGE",
+      "description": "The employer reserves broad discretion to change the wage and payment date. This clause requires legal review.",
+      "legal_references": ["Articles 89", "107-108"],
+      "severity": "Medium"
+    }
+  ]
+}

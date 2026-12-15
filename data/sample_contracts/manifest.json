@@ -1,0 +1,83 @@
+
+{
+  "dataset_name": "LexGuard Synthetic Employment Contract Dataset",
+  "version": "1.0",
+  "jurisdiction": "Egypt",
+  "law_reference": "Labor Law No. 14 of 2025",
+  "synthetic": true,
+  "contracts": [
+    {
+      "document_id": "C-001",
+      "path": "clean_contracts/clean_contract_01.md",
+      "contract_type": "indefinite_term",
+      "category": "clean",
+      "expected_issue_ids": []
+    },
+    {
+      "document_id": "F-001",
+      "path": "flawed_contracts/contract_01_working_hours.md",
+      "contract_type": "indefinite_term",
+      "category": "flawed",
+      "expected_issue_ids": [
+        "EXCESSIVE_WORKING_HOURS",
+        "NO_REST_BREAK",
+        "WEEKLY_REST_REVIEW"
+      ]
+    },
+    {
+      "document_id": "F-002",
+      "path": "flawed_contracts/contract_02_probation.md",
+      "contract_type": "fixed_term",
+      "category": "flawed",
+      "expected_issue_ids": [
+        "PROBATION_OVER_LIMIT",
+        "REPEATED_PROBATION"
+      ]
+    },
+    {
+      "document_id": "F-003",
+      "path": "flawed_contracts/contract_03_annual_leave.md",
+      "contract_type": "indefinite_term",
+      "category": "flawed",
+      "expected_issue_ids": [
+        "ANNUAL_LEAVE_WAIVER",
+        "UNUSED_LEAVE_FORFEITURE"
+      ]
+    },
+    {
+      "document_id": "F-004",
+      "path": "flawed_contracts/contract_04_termination.md",
+      "contract_type": "indefinite_term",
+      "category": "flawed",
+      "expected_issue_ids": [
+        "TERMINATION_WITHOUT_REASON",
+        "NOTICE_WAIVER",
+        "COMPENSATION_WAIVER"
+      ]
+    },
+    {
+      "document_id": "F-005",
+      "path": "flawed_contracts/contract_05_wage_ambiguity.md",
+      "contract_type": "indefinite_term",
+      "category": "flawed",
+      "expected_issue_ids": [
+        "WAGE_NOT_SPECIFIED",
+        "PAYMENT_TERMS_UNCLEAR",
+        "UNILATERAL_WAGE_CHANGE"
+      ]
+    },
+    {
+      "document_id": "F-006",
+      "path": "flawed_contracts/contract_06_missing_particulars.md",
+      "contract_type": "employment",
+      "category": "flawed",
+      "expected_issue_ids": [
+        "INCOMPLETE_PARTIES",
+        "MISSING_START_DATE",
+        "MISSING_WORKPLACE",
+        "MISSING_JOB_DETAILS",
+        "MISSING_WAGE"
+      ]
+    }
+  ]
+}

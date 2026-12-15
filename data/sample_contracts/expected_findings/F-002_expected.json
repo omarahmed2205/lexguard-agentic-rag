@@ -1,0 +1,22 @@
+
+{
+  "document_id": "F-002",
+  "expected_issue_ids": [
+    "PROBATION_OVER_LIMIT",
+    "REPEATED_PROBATION"
+  ],
+  "expected_findings": [
+    {
+      "issue_id": "PROBATION_OVER_LIMIT",
+      "description": "The six-month probation period exceeds the three-month maximum stated in the supplied translation.",
+      "legal_references": ["Article 90"],
+      "severity": "High"
+    },
+    {
+      "issue_id": "REPEATED_PROBATION",
+      "description": "The contract attempts to apply a new probation period when the employee is rehired by the same employer.",
+      "legal_references": ["Article 90"],
+      "severity": "High"
+    }
+  ]
+}
