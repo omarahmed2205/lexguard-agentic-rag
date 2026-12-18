@@ -40,6 +40,7 @@ def initialize_node(state: GraphState) -> dict:
         "retrieval_query": "",
         "evaluation_feedback": "",
         "approval_status": "pending",
+        "approved_clause_ids": None,
         "redlined_contract": "",
         "answer": ""
     }

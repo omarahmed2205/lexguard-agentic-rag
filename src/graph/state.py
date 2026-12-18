@@ -45,6 +45,7 @@ class GraphState(TypedDict, total=False):
 
     # Human-in-the-Loop
     approval_status: str
+    approved_clause_ids: list[str] | None
 
     # Conversation history
     messages: Annotated[list[AnyMessage], add_messages]

@@ -504,7 +504,21 @@ if st.session_state.pending is not None:
 
     review_data = st.session_state.pending
 
+    selected_ids = []
+
+    thread_id = st.session_state.config[
+        "configurable"
+    ]["thread_id"]
+
     for change in review_data.get("changes", []):
+
+        clause_id = change.get("clause_id")
+
+        if st.checkbox(
+            f"Approve revision for {clause_id}",
+            key=f"{thread_id}_{clause_id}"
+        ):
+            selected_ids.append(clause_id)
 
         with st.expander(
             change.get("clause_id", "Clause"),
@@ -538,11 +552,14 @@ if st.session_state.pending is not None:
     with approve_col:
 
         if st.button(
-            "Approve All Changes",
-            type="primary"
+            f"Apply Selected Changes ({len(selected_ids)})",
+            type="primary",
+            disabled=not selected_ids
         ):
 
-            resume_request("approve")
+            resume_request({
+                "approved_clause_ids": selected_ids
+            })
             st.rerun()
 
     with reject_col:

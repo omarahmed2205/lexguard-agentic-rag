@@ -51,6 +51,35 @@ def human_review_node(state: GraphState) -> dict:
         "options": ["approve", "reject"]
     })
 
+    # Validate individual clause approvals.
+    if isinstance(decision, dict):
+
+        selected = decision.get("approved_clause_ids")
+
+        available = [
+            change["clause_id"]
+            for change in proposed_changes
+        ]
+
+        if (
+            not isinstance(selected, list)
+            or any(not isinstance(item, str) for item in selected)
+            or len(selected) != len(set(selected))
+            or len(available) != len(set(available))
+            or not set(selected).issubset(set(available))
+        ):
+            return {
+                "approval_status": "invalid_decision",
+                "approved_clause_ids": []
+            }
+
+        return {
+            "approval_status": (
+                "approved" if selected else "rejected"
+            ),
+            "approved_clause_ids": selected
+        }
+
     # Apply the human decision.
     if isinstance(decision, str):
 
