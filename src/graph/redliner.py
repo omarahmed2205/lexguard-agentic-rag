@@ -25,10 +25,41 @@ def contract_redliner_node(state: GraphState) -> dict:
             "answer": "No approved changes were applied."
         }
 
+    selected = state.get("approved_clause_ids")
+
+    if selected is not None:
+
+        eligible = [
+            finding.get("clause_id")
+            for finding in findings
+            if finding.get("risk_level") in [
+                "low", "medium", "high"
+            ]
+            and finding.get("proposed_revision", "").strip()
+        ]
+
+        if (
+            not isinstance(selected, list)
+            or not selected
+            or any(not isinstance(item, str) for item in selected)
+            or len(selected) != len(set(selected))
+            or any(eligible.count(item) != 1 for item in selected)
+        ):
+            return {
+                "redlined_contract": original_contract,
+                "answer": "Invalid selection. No changes applied."
+            }
+
     replacements = []
 
     # Prepare approved replacements.
     for finding in findings:
+
+        if (
+            selected is not None
+            and finding.get("clause_id") not in selected
+        ):
+            continue
 
         original_text = finding.get("text", "")
 
