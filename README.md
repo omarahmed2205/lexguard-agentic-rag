@@ -1,4 +1,4 @@
-﻿# LexGuard AI
+﻿# LexGuard AI.1
 
 Agentic RAG system for Egyptian employment contract auditing, 
 legal question answering, risk detection, and selective contract redlining.
