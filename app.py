@@ -605,23 +605,69 @@ if result.get("redlined_contract"):
 # 15. Execution Trace
 # ==========================================
 
+
 if st.session_state.trace:
 
     st.divider()
+    st.subheader("Workflow Execution")
 
-    with st.expander(
-        "Workflow Execution Trace"
-    ):
+    trace = st.session_state.trace
 
-        for index, entry in enumerate(
-            st.session_state.trace, start=1
-        ):
+    def node_label(entry):
+
+        node = entry.get("node", "")
+
+        if node == "__interrupt__":
+            return "Human Approval - Paused"
+
+        label = node.replace("_", " ").title()
+
+        feedback = str(
+            entry.get("evaluation_feedback", "")
+        ).strip().upper()
+
+        if "evaluator" in node:
+
+            if feedback == "PASS":
+                label += " (PASS)"
+
+            elif feedback.startswith("FAIL"):
+                label += " (FAIL)"
+
+        return label
+
+    if st.session_state.error_message:
+        st.error("Execution failed.")
+
+    elif st.session_state.pending is not None:
+        st.warning("Waiting for human approval.")
+
+    elif st.session_state.result.get(
+        "approval_status"
+    ) == "blocked":
+        st.warning("Audit blocked: evidence not verified.")
+
+    else:
+        st.success("Workflow execution completed.")
+
+    st.markdown(
+        " **->** ".join(
+            f"**{node_label(entry)}**"
+            for entry in trace
+        )
+    )
+
+    with st.expander("Detailed Execution Trace"):
+
+        for index, entry in enumerate(trace, start=1):
 
             st.markdown(
-                f"**Step {index}:** {entry['node']}"
+                f"**Step {index}: {node_label(entry)}**"
             )
 
             for key, value in entry.items():
 
                 if key != "node":
                     st.write(f"{key}: {value}")
+
+            st.divider()
