@@ -1,0 +1,578 @@
+[
+  {
+    "case": "Probation Question",
+    "expected_intent": "legal_qa",
+    "actual_intent": "legal_qa",
+    "intent_correct": true,
+    "retrieved_articles": [
+      "140",
+      "141",
+      "6",
+      "90"
+    ],
+    "retrieval_hit": true,
+    "latency_seconds": 12.04,
+    "retry_count": 0,
+    "evaluation": "",
+    "answer": "**Answer:**  \nThe maximum probation period in an individual labor contract is **three months**.\n\n**Explanation:**  \nArticle 90 of the Egyptian Labor Law states that the probation period “shall not exceed three months,” and a worker cannot be placed on probation more than once with the same employer.\n\n**Article reference:** Article 90.\n\n**Source:** Translation of Labor Law No. 14 of 2025, Article 90 (page 39).",
+    "findings": [],
+    "evidence": [
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "90",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_90",
+          "page_start": 39,
+          "page_end": 39,
+          "chunk_index": 0,
+          "_id": "0adffa2e-5b02-426b-acd3-acfcd9755e9f",
+          "_collection_name": "lexguard_labor_law"
+        },
+        "text": "Article 90: \nThe probation period in an individual labor contract shall not exceed three months. \n \nA worker may not be placed on probation more than once with the same employer."
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "141",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_141",
+          "page_start": 56,
+          "page_end": 56,
+          "chunk_index": 0,
+          "_id": "cd597172-d2a7-4b32-b46a-e0a8a2f5a766",
+          "_collection_name": "lexguard_labor_law"
+        },
+        "text": "Article 141: \nNo disciplinary sanction may be imposed on the employee unless they have been: \n• Notified in writing of the alleged violation, \n• Heard and given the opportunity to present their defense, \n• And a record of the investigation is kept in their personal file. \n \nThe investigation must commence within seven (7) days of discovering the violation and be \ncompleted within three (3) months. An extension of up to another three months may be granted \nif new facts or documents emerge. \n \nThe employee’s labor union may assign a representative to attend the investigation. \n \nFor violations punishable by a warning or deduction not exceeding one day’s wage, the \ninvestigation may be conducted orally, provided that the decision imposing the penalty includes \nthe substance of the investigation. \n \nIn all cases, the decision imposing the sanction must be reasoned and justified."
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "promulgation",
+          "article_number": "6",
+          "article_title": "Promulgation",
+          "article_id": "law_promulgation_6",
+          "page_start": 3,
+          "page_end": 4,
+          "chunk_index": 0,
+          "_id": "704f600e-08a1-4485-95c0-3d96f9ed1953",
+          "_collection_name": "lexguard_labor_law"
+        },
+        "text": "Article 6 – Promulgation: \nEmployers may hire workers without requiring them to obtain the professional or trade license \nreferenced in Article (27) of the accompanying law, provided they regularize their status within \nno more than three years from the date of issuance of the regulatory decisions governing the \nlicensing procedures. \n \n\n\n \n \n \nAs an exception, the Prime Minister may, upon the recommendation of the Minister responsible \nfor labor affairs, extend the grace period for similar periods not exceeding a total of three years. \nIn all cases, workers employed by an employer for more than one year prior to the enactment of \nthe accompanying law shall be exempt from obtaining such licenses. \n \nEntities subject to the provisions of Articles (22) and (41) of the accompanying law must also \nregularize their status in accordance with the law within one year of its effective date. The Prime \nMinister may extend this period for one or more terms not exceeding a total of two years upon \nthe recommendation of the Minister responsible for labor affairs."
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "140",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_140",
+          "page_start": 56,
+          "page_end": 56,
+          "chunk_index": 0,
+          "_id": "c3bcf791-79a7-47ba-956b-a76ad9c7c55c",
+          "_collection_name": "lexguard_labor_law"
+        },
+        "text": "Article 140: \nThe employer may not impose more than one sanction for the same violation. It is also \nprohibited to combine wage deduction under Article 139 with any other financial penalty, if the \ntotal deduction exceeds five days’ wages per month."
+      }
+    ]
+  },
+  {
+    "case": "Annual Leave Question",
+    "expected_intent": "legal_qa",
+    "actual_intent": "legal_qa",
+    "intent_correct": true,
+    "retrieved_articles": [
+      "124",
+      "125",
+      "126",
+      "57"
+    ],
+    "retrieval_hit": true,
+    "latency_seconds": 2.79,
+    "retry_count": 0,
+    "evaluation": "",
+    "answer": "**Direct answer**\n\n- **Length of paid annual leave**  \n  * 15 days for the first year of service.  \n  * 21 days from the second year onward.  \n  * 30 days for employees who have completed ten full years of service with one or more employers **or** who are over 50 years old.  \n  * 45 days for persons with disabilities and dwarfs.  \n\n- **Pro‑rata leave** – If the employee has worked less than one year, leave is granted proportionally to the time served, provided the employee has completed at least six months with the employer.\n\n- **Additional days** – An extra 7 days is added for employees working in hazardous, unhealthy, or remote locations as defined by the competent minister.\n\n- **Timing and use**  \n  * The employer decides the dates of leave according to work requirements, but must inform the employee.  \n  * Leave may not be interrupted except for compelling work‑related reasons.  \n  * Employees cannot waive the right to take leave; if they refuse in writing, they lose the right to a cash equivalent.  \n  * At least **15 days** of leave must be taken each year, including a minimum of **6 consecutive days**.  \n  * Leave cannot be split, carried over, or deferred for children, persons with disabilities, or dwarfs.  \n\n- **Settlement**  \n  * The employer must settle any unused leave (or its cash equivalent) at least once every three years.  \n  * If the employment relationship ends before the employee uses the accrued leave, the employee is entitled to compensation for the unused portion.\n\n**Explanation based on the retrieved context**\n\nArticle 124 sets out the basic entitlement to paid annual leave and the special categories (seniority, age, disability) that increase the number of days, as well as the proportional rule for service under one year and the extra 7 days for hazardous work. Article 125 governs how the employer schedules the leave, the minimum amount that must be taken each year, the prohibition on waiving the right, and the settlement rules for unused leave. Article 126 deals with exam‑related leave, which is separate from the annual‑leave balance.\n\n**Relevant articles**\n\n- Article 124 (leave length, proportionality, extra days)  \n- Article 125 (timing, minimum days, waiver, settlement)  \n- Article 126 (exam leave – not deducted from annual leave)\n\n**Source**\n\nTranslation of Labor Law No. 14 of 2025, Articles 124‑126.",
+    "findings": [],
+    "evidence": [
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "124",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_124",
+          "page_start": 49,
+          "page_end": 50,
+          "chunk_index": 0,
+          "_id": "cb10a6b0-be89-49b9-afff-72c7a7fcca64",
+          "_collection_name": "lexguard_labor_law"
+        },
+        "text": "Article 124: \nThe employee is entitled to paid annual leave, excluding official holidays, public occasions, and \nweekly rest days, as follows: \n• Fifteen (15) days in the first year of service. \n• Twenty-one (21) days starting from the second year. \n• Thirty (30) days for employees who have completed ten full years of service with one or \nmore employers, or who are over fifty years of age. \n• Forty-five (45) days for persons with disabilities and dwarfs. \n \n\n\n \n \n \nIf the employee's period of service is less than one year, leave shall be granted proportionally to \nthe time spent in service, provided the employee has completed at least six months with the \nemployer. \n \nIn all cases, the duration of annual leave shall be increased by seven (7) days for employees \nworking in hazardous, unhealthy, or remote locations, as specified by the competent minister \nfollowing consultation with relevant authorities."
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "125",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_125",
+          "page_start": 50,
+          "page_end": 50,
+          "chunk_index": 0,
+          "_id": "bd085a8e-31df-45c3-b5bb-f078c1bbbe4f",
+          "_collection_name": "lexguard_labor_law"
+        },
+        "text": "Article 125: \nThe employer shall determine the timing of annual leave based on work requirements and \nconditions. Leave may not be interrupted except for compelling reasons required by the interest \nof work. \n \nEmployees may not waive their right to annual leave and are obligated to take it on the date and \nfor the duration determined and communicated by the employer. If the employee refuses in \nwriting to take the leave, they forfeit the right to claim its monetary equivalent. \n \nIn all cases, the employee must take at least fifteen (15) days of leave annually, including a \nminimum of six (6) consecutive days. \n \nThe employer must settle the employee’s leave balance or its cash equivalent at least once every \nthree years. If the employment relationship ends before the employee uses their leave balance, \nthey are entitled to receive compensation for the unused portion. \n \nLeave may not be split, carried over, or deferred for children, persons with disabilities, or dwarfs."
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "126",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_126",
+          "page_start": 50,
+          "page_end": 51,
+          "chunk_index": 0,
+          "_id": "5bbe0871-41f8-41f1-8a67-016413d824c9",
+          "_collection_name": "lexguard_labor_law"
+        },
+        "text": "Article 126: \nThe employee has the right to determine the timing of their annual leave if they are scheduled to \nsit for an exam at any stage of education, provided they notify the employer at least fifteen (15) \ndays in advance. \n \nThe employee is entitled to paid exam leave for the actual exam days, which shall not be \ndeducted from the annual leave balance, provided that: \n• The employer is notified at least ten (10) days prior to the leave. \n• The employee submits proof of actual exam attendance."
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "57",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_57",
+          "page_start": 28,
+          "page_end": 29,
+          "chunk_index": 0,
+          "_id": "5984c2d1-37cf-4926-b24d-c72455a43a22",
+          "_collection_name": "lexguard_labor_law"
+        },
+        "text": "Article 57: \nSubject to the provisions of the second paragraph of Article (72) of the Child Law (Law No. 12 of \n1996), a female worker in an establishment employing fifty workers or more is entitled to unpaid \nleave of up to two years to care for her child. This leave is available no more than three times \nduring her service, provided at least one year has passed since her employment and that there is \nat least a two-year gap between the first and second leave periods."
+      }
+    ]
+  },
+  {
+    "case": "Working Hours Question",
+    "expected_intent": "legal_qa",
+    "actual_intent": "legal_qa",
+    "intent_correct": true,
+    "retrieved_articles": [
+      "119",
+      "120",
+      "121",
+      "123"
+    ],
+    "retrieval_hit": true,
+    "latency_seconds": 1.72,
+    "retry_count": 0,
+    "evaluation": "",
+    "answer": "**Answer**\n\n- **Overtime** – When work must be extended beyond the normal schedule, the employee must receive extra pay:  \n  • At least **35 %** above the normal hourly wage for daytime overtime.  \n  • At least **70 %** above the normal hourly wage for nighttime overtime.  \n  • If overtime is performed on a **rest day**, the employee gets an additional day’s wage **plus** a substitute day off in the following week.  \n  • The total time the employee is present at the workplace may not exceed **12 hours per day**.\n\n- **Rest breaks** –  \n  • The interval between the start and end of a workday may not be more than **10 hours** (or 12 hours for workers whose jobs are intermittent or of a special nature as defined by the Minister).  \n  • Rest periods that the employee spends on‑site are counted as part of the time present at the workplace.  \n  • Employees must receive a **continuous weekly rest of at least 24 hours** after a maximum of six consecutive working days; this rest day is paid.  \n  • In remote areas or where continuous operation is required, weekly rest days may be accumulated for up to **eight weeks**, subject to internal regulations.\n\n**Explanation**\n\nArticle 121 sets the minimum overtime rates (35 % daytime, 70 % nighttime) and the entitlement to an extra day’s wage plus a compensatory day off when overtime occurs on a rest day. It also limits total daily presence to 12 hours.\n\nArticle 119 governs daily working time and rest periods, limiting the workday to 10 hours (12 hours for certain exempt categories) and stating that on‑site rest periods count as time at the workplace.\n\nArticle 120 establishes the weekly rest requirement of at least 24 continuous hours after no more than six consecutive workdays, with provisions for accumulated rest in special circumstances.\n\n**Relevant Articles**: 121, 119, 120 (Labor Law No. 14 of 2025).\n\n**Source**: Translation of Labor Law No. 14 of 2025, Articles 119‑121, 120.",
+    "findings": [],
+    "evidence": [
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "121",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_121",
+          "page_start": 48,
+          "page_end": 49,
+          "chunk_index": 0,
+          "_id": "70070519-5bab-4b95-ae3f-9222eed1a4ba",
+          "_collection_name": "lexguard_labor_law"
+        },
+        "text": "Article 121: \nThe employer may deviate from the provisions of Articles (117, 118, 119, 120) in cases of urgent \nwork requirements or exceptional circumstances, provided the administrative authority is \nnotified within seven days of the occurrence, with justification for the additional work and the \nestimated duration. \n \nIn such cases, the employee is entitled, in addition to their regular wage, to compensation for \novertime hours as agreed in the individual or collective employment contract. The rate of \novertime compensation must not be less than: \n• 35% of the normal hourly wage for daytime overtime, \n• 70% for nighttime overtime. \n \nIf the work occurs on a rest day, the employee is entitled to an additional day’s wage as \ncompensation, and the employer must grant a substitute day off during the following week. \nIn all cases, an employee’s total presence at the workplace shall not exceed twelve (12) hours per \nday."
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "119",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_119",
+          "page_start": 47,
+          "page_end": 48,
+          "chunk_index": 0,
+          "_id": "d96221e7-450e-4b14-bb0e-4c627227532f",
+          "_collection_name": "lexguard_labor_law"
+        },
+        "text": "Article 119: \nWork hours and rest periods must be organized such that the duration between the start and end \nof working hours does not exceed ten hours per day. Rest periods shall be considered part of the \nemployee’s time at the workplace if the employee remains on-site during those periods. \n \n \n \n \n\n\n \n \nExempt from this provision are employees engaged in work that is intermittent by nature or of a \nspecial nature, as specified by the competent Minister. In such cases, the total time the employee \nis present at the establishment shall not exceed twelve hours per day."
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "120",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_120",
+          "page_start": 48,
+          "page_end": 48,
+          "chunk_index": 0,
+          "_id": "d433c9f1-123d-44d6-8a4b-aa2894983dfd",
+          "_collection_name": "lexguard_labor_law"
+        },
+        "text": "Article 120: \nThe employer must organize the work schedule in a way that guarantees each employee a \nweekly rest period of no less than twenty-four (24) continuous hours, after a maximum of six \nconsecutive working days. In all cases, the weekly rest period shall be paid. \n \nAs an exception to the first paragraph, in remote areas or where the nature or conditions of work \nrequire continuous operations, weekly rest days may be accumulated for a period not exceeding \neight weeks. Internal work regulations shall define the rules for obtaining accumulated rest days. \nEstablishments with fewer than ten employees shall set their own rules for managing rest periods \nin accordance with decisions issued by the establishment. \n \nThe calculation of accumulated weekly rest shall be made from the time workers arrive at the \nnearest accessible transportation point and ends upon their return to that point."
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "123",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_123",
+          "page_start": 49,
+          "page_end": 49,
+          "chunk_index": 0,
+          "_id": "7d98beef-d4ee-4928-9dfd-d1371d8cba0b",
+          "_collection_name": "lexguard_labor_law"
+        },
+        "text": "Article 123: \nThe provisions of Articles (117, 118, 119, and the second paragraph of 120) shall not apply to the \nfollowing categories: \n• Authorized representatives of the employer. \n• Employees engaged in preparatory or supplementary tasks that must be performed \nbefore or after regular working hours. \n• Employees assigned to security or cleaning duties. \n \nThe maximum actual and overtime working hours for the jobs listed in items (2) and (3) shall be \ndetermined by a decree from the competent Minister. Employees in these categories shall be \nentitled to overtime pay in accordance with Article 121 of this Law. \n \n \nBook Three – Employment Relations \nChapter One – Individual Employment Relations \nSection Five – Leave (Vacations)"
+      }
+    ]
+  },
+  {
+    "case": "Risky Probation Clause",
+    "expected_intent": "contract_audit",
+    "actual_intent": "contract_audit",
+    "intent_correct": true,
+    "retrieved_articles": [
+      "141",
+      "145",
+      "2",
+      "90"
+    ],
+    "retrieval_hit": true,
+    "latency_seconds": 1.91,
+    "retry_count": 0,
+    "evaluation": "PASS",
+    "answer": "",
+    "findings": [
+      {
+        "clause_id": "C-001",
+        "section": "Probation Period",
+        "text": "The employee shall undergo a probation period of twelve months.",
+        "risk_level": "high",
+        "reason": "Article 90 of the Egyptian Labor Law No. 14 of 2025 limits the probation period in an individual labor contract to a maximum of three months and prohibits placing the same employee on probation more than once. The clause specifies a twelve‑month probation, which exceeds the statutory limit and is therefore unlawful.",
+        "sources": [
+          {
+            "evidence_id": "E-1",
+            "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+            "source_type": "law",
+            "article_number": "90",
+            "page_start": 39,
+            "page_end": 39
+          }
+        ],
+        "proposed_revision": "The employee shall undergo a probation period not exceeding three months, in accordance with Article 90 of the Labor Law No. 14 of 2025."
+      }
+    ],
+    "evidence": [
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "90",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_90",
+          "page_start": 39,
+          "page_end": 39,
+          "chunk_index": 0,
+          "_id": "0adffa2e-5b02-426b-acd3-acfcd9755e9f",
+          "_collection_name": "lexguard_labor_law",
+          "clause_id": "C-001",
+          "evidence_id": "E-1"
+        },
+        "text": "Article 90: \nThe probation period in an individual labor contract shall not exceed three months. \n \nA worker may not be placed on probation more than once with the same employer."
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "141",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_141",
+          "page_start": 56,
+          "page_end": 56,
+          "chunk_index": 0,
+          "_id": "cd597172-d2a7-4b32-b46a-e0a8a2f5a766",
+          "_collection_name": "lexguard_labor_law",
+          "clause_id": "C-001",
+          "evidence_id": "E-2"
+        },
+        "text": "Article 141: \nNo disciplinary sanction may be imposed on the employee unless they have been: \n• Notified in writing of the alleged violation, \n• Heard and given the opportunity to present their defense, \n• And a record of the investigation is kept in their personal file. \n \nThe investigation must commence within seven (7) days of discovering the violation and be \ncompleted within three (3) months. An extension of up to another three months may be granted \nif new facts or documents emerge. \n \nThe employee’s labor union may assign a representative to attend the investigation. \n \nFor violations punishable by a warning or deduction not exceeding one day’s wage, the \ninvestigation may be conducted orally, provided that the decision imposing the penalty includes \nthe substance of the investigation. \n \nIn all cases, the decision imposing the sanction must be reasoned and justified."
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "2",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_2",
+          "page_start": 10,
+          "page_end": 10,
+          "chunk_index": 0,
+          "_id": "0b41c308-6685-46dd-8f3a-18bdab2f81cc",
+          "_collection_name": "lexguard_labor_law",
+          "clause_id": "C-001",
+          "evidence_id": "E-3"
+        },
+        "text": "Article 2: \nFor the purposes of applying the provisions of this law, a year shall be considered 365 days, and \na month shall be considered 30 days, unless otherwise agreed. \n \nChapter 1 - Definitions and General Provisions: Section 2 - General Provisions"
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "145",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_145",
+          "page_start": 57,
+          "page_end": 57,
+          "chunk_index": 0,
+          "_id": "ba40187d-dcd9-4e91-b223-79fe4413e78f",
+          "_collection_name": "lexguard_labor_law",
+          "clause_id": "C-001",
+          "evidence_id": "E-4"
+        },
+        "text": "Article 145: \nThe employer may suspend the employee from work temporarily by a written decision for up to \nsixty (60) days with full pay in the following cases: \n• If the employee is referred for investigation for a violation committed in the workplace \nand the interests of the investigation require such suspension. \n• If the employee is accused of a felony or a misdemeanor involving dishonesty, breach of \ntrust, public morality, or any other crime committed in the workplace. \n• If the employer submits a request to the competent labor court for the employee’s \ndismissal."
+      },
+      {
+        "metadata": {
+          "source": "employment_contract_template.md",
+          "source_type": "template",
+          "section": "contract_template",
+          "article_number": null,
+          "article_title": "4. Probation Period",
+          "article_id": "template_4_probation_period",
+          "chunk_index": 0,
+          "_id": "1282f976-647c-4dd8-912d-bae1f69dbb03",
+          "_collection_name": "lexguard_labor_law",
+          "clause_id": "C-001",
+          "evidence_id": "E-5"
+        },
+        "text": "## 4. Probation Period\n\nThe probation period shall be [DURATION].\n\nThe probation period and its application must comply with applicable labor legislation."
+      },
+      {
+        "metadata": {
+          "source": "employment_contract_template.md",
+          "source_type": "template",
+          "section": "contract_template",
+          "article_number": null,
+          "article_title": "5. Working Hours and Weekly Rest",
+          "article_id": "template_5_working_hours_and_weekly_rest",
+          "chunk_index": 0,
+          "_id": "baf3dcd2-cebd-4e71-a302-198bd540b1a0",
+          "_collection_name": "lexguard_labor_law",
+          "clause_id": "C-001",
+          "evidence_id": "E-6"
+        },
+        "text": "## 5. Working Hours and Weekly Rest\n\nWorking Days: [WORKING DAYS]\n\nDaily Working Hours: [START TIME] to [END TIME].\n\nMeal and Rest Breaks: [BREAK DETAILS].\n\nWeekly Rest Day: [WEEKLY REST DAY].\n\nAny overtime shall be recorded and compensated in accordance with applicable law."
+      }
+    ],
+    "risk_detected": true
+  },
+  {
+    "case": "Risky Annual Leave Clause",
+    "expected_intent": "contract_audit",
+    "actual_intent": "contract_audit",
+    "intent_correct": true,
+    "retrieved_articles": [
+      "124",
+      "125",
+      "127",
+      "128"
+    ],
+    "retrieval_hit": true,
+    "latency_seconds": 18.12,
+    "retry_count": 0,
+    "evaluation": "PASS",
+    "answer": "",
+    "findings": [
+      {
+        "clause_id": "C-001",
+        "section": "Annual Leave",
+        "text": "The employee is not entitled to any annual leave.",
+        "risk_level": "high",
+        "reason": "Egyptian Labor Law No. 14 of 2025 mandates a minimum paid annual leave (15 days in the first year, increasing with seniority) and expressly states that employees may not waive this right (Article 124 and Article 125). The clause \"The employee is not entitled to any annual leave\" directly contradicts these statutory provisions, making the clause illegal and void. This creates a high legal risk of contract unenforceability and potential liability for the employer.",
+        "sources": [
+          {
+            "evidence_id": "E-1",
+            "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+            "source_type": "law",
+            "article_number": "125",
+            "page_start": 50,
+            "page_end": 50
+          },
+          {
+            "evidence_id": "E-2",
+            "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+            "source_type": "law",
+            "article_number": "124",
+            "page_start": 49,
+            "page_end": 50
+          }
+        ],
+        "proposed_revision": "The employee is entitled to paid annual leave in accordance with Article 124 of Labor Law No. 14 of 2025: fifteen (15) days in the first year of service, twenty‑one (21) days from the second year, and thirty (30) days after ten years of service (or as otherwise provided by law). The employee may not waive this right, and the employer shall determine the timing of leave as required by Article 125."
+      }
+    ],
+    "evidence": [
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "125",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_125",
+          "page_start": 50,
+          "page_end": 50,
+          "chunk_index": 0,
+          "_id": "bd085a8e-31df-45c3-b5bb-f078c1bbbe4f",
+          "_collection_name": "lexguard_labor_law",
+          "clause_id": "C-001",
+          "evidence_id": "E-1"
+        },
+        "text": "Article 125: \nThe employer shall determine the timing of annual leave based on work requirements and \nconditions. Leave may not be interrupted except for compelling reasons required by the interest \nof work. \n \nEmployees may not waive their right to annual leave and are obligated to take it on the date and \nfor the duration determined and communicated by the employer. If the employee refuses in \nwriting to take the leave, they forfeit the right to claim its monetary equivalent. \n \nIn all cases, the employee must take at least fifteen (15) days of leave annually, including a \nminimum of six (6) consecutive days. \n \nThe employer must settle the employee’s leave balance or its cash equivalent at least once every \nthree years. If the employment relationship ends before the employee uses their leave balance, \nthey are entitled to receive compensation for the unused portion. \n \nLeave may not be split, carried over, or deferred for children, persons with disabilities, or dwarfs."
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "124",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_124",
+          "page_start": 49,
+          "page_end": 50,
+          "chunk_index": 0,
+          "_id": "cb10a6b0-be89-49b9-afff-72c7a7fcca64",
+          "_collection_name": "lexguard_labor_law",
+          "clause_id": "C-001",
+          "evidence_id": "E-2"
+        },
+        "text": "Article 124: \nThe employee is entitled to paid annual leave, excluding official holidays, public occasions, and \nweekly rest days, as follows: \n• Fifteen (15) days in the first year of service. \n• Twenty-one (21) days starting from the second year. \n• Thirty (30) days for employees who have completed ten full years of service with one or \nmore employers, or who are over fifty years of age. \n• Forty-five (45) days for persons with disabilities and dwarfs. \n \n\n\n \n \n \nIf the employee's period of service is less than one year, leave shall be granted proportionally to \nthe time spent in service, provided the employee has completed at least six months with the \nemployer. \n \nIn all cases, the duration of annual leave shall be increased by seven (7) days for employees \nworking in hazardous, unhealthy, or remote locations, as specified by the competent minister \nfollowing consultation with relevant authorities."
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "128",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_128",
+          "page_start": 51,
+          "page_end": 51,
+          "chunk_index": 0,
+          "_id": "72c3dff2-3dce-4ee2-9e82-e96538342181",
+          "_collection_name": "lexguard_labor_law",
+          "clause_id": "C-001",
+          "evidence_id": "E-3"
+        },
+        "text": "Article 128: \nThe employee may be absent from work for emergency reasons for a maximum of seven (7) days \nper year, not exceeding two (2) days at a time. Emergency leave shall be deducted from the \nemployee’s annual leave balance. \n \nAn employee is entitled to paid emergency leave on the day of their child’s birth, up to a \nmaximum of three times during their total period of service, even if they are employed by \ndifferent employers, without prejudice to disciplinary measures."
+      },
+      {
+        "metadata": {
+          "source": "Translation-of-Labor-law-No.-14-of-2025.pdf",
+          "source_type": "law",
+          "section": "main_law",
+          "article_number": "127",
+          "article_title": "Untitled",
+          "article_id": "law_main_law_127",
+          "page_start": 51,
+          "page_end": 51,
+          "chunk_index": 0,
+          "_id": "72c2a490-fb2d-4b12-a83f-b556acc22124",
+          "_collection_name": "lexguard_labor_law",
+          "clause_id": "C-001",
+          "evidence_id": "E-4"
+        },
+        "text": "Article 127: \nThe employer may deny payment or reclaim wages paid for a leave period if it is proven that the \nemployee has misused the leave or did not take it as justified."
+      },
+      {
+        "metadata": {
+          "source": "employment_contract_template.md",
+          "source_type": "template",
+          "section": "contract_template",
+          "article_number": null,
+          "article_title": "7. Leave Entitlements",
+          "article_id": "template_7_leave_entitlements",
+          "chunk_index": 0,
+          "_id": "dec693d2-dae2-4f37-8d87-9ec9a1cb46f8",
+          "_collection_name": "lexguard_labor_law",
+          "clause_id": "C-001",
+          "evidence_id": "E-5"
+        },
+        "text": "## 7. Leave Entitlements\n\nAnnual leave, emergency leave, official holidays, and sick leave shall be administered in accordance with applicable Egyptian labor legislation."
+      },
+      {
+        "metadata": {
+          "source": "employment_contract_template.md",
+          "source_type": "template",
+          "section": "contract_template",
+          "article_number": null,
+          "article_title": "9. Confidentiality",
+          "article_id": "template_9_confidentiality",
+          "chunk_index": 0,
+          "_id": "8c339d00-8826-4b17-8096-c328a2de86d5",
+          "_collection_name": "lexguard_labor_law",
+          "clause_id": "C-001",
+          "evidence_id": "E-6"
+        },
+        "text": "## 9. Confidentiality\n\nThe Employee shall protect legitimate confidential business information.\n\nThis clause shall not waive statutory employee rights or restrict lawful protected activities."
+      }
+    ],
+    "risk_detected": true
+  },
+  {
+    "case": "General Greeting",
+    "expected_intent": "general",
+    "actual_intent": "general",
+    "intent_correct": true,
+    "retrieved_articles": [],
+    "retrieval_hit": null,
+    "latency_seconds": 0.33,
+    "retry_count": 0,
+    "evaluation": "",
+    "answer": "Welcome to LexGuard AI. I can help you review Egyptian employment contracts, identify potential legal risks, and answer Egyptian labor law questions. How can I help you?",
+    "findings": [],
+    "evidence": []
+  },
+  {
+    "case": "Out of Scope",
+    "expected_intent": "out_of_scope",
+    "actual_intent": "out_of_scope",
+    "intent_correct": true,
+    "retrieved_articles": [],
+    "retrieval_hit": null,
+    "latency_seconds": 0.21,
+    "retry_count": 0,
+    "evaluation": "",
+    "answer": "Sorry, this request is outside the scope of LexGuard AI. The system specializes in Egyptian employment contracts and Egyptian labor law only.",
+    "findings": [],
+    "evidence": []
+  }
+]
