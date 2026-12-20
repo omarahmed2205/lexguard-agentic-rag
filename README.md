@@ -200,3 +200,14 @@ Remaining:
 https://github.com/omarahmed2205/lexguard-agentic-rag
 
 Default branch: feature/rag-and-routing
+
+## Member 3 Evaluation
+
+Run the benchmark:
+
+python benchmark.py
+
+Final regression testing: 36/36 checks passed.
+
+Benchmark results and final technical documentation
+are available in the evaluation directory.
